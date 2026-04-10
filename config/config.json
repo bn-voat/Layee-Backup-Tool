@@ -1,0 +1,13 @@
+{
+    "token": "",
+    "backupSettings": {
+        "includeRoles": true,
+        "includeChannels": true,
+        "includeCategories": true,
+        "includeEmojis": true,
+        "includeBans": true,
+        "includeMessages": false,
+        "maxMessagesPerChannel": 100,
+        "delayBetweenActions": 500
+    }
+}
